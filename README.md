@@ -28,8 +28,8 @@ The repository contains:
 | Day | Topics | Status |
 |---|---|---|
 | [Day 01](Day-01/) | Strings, concatenation, length, indexing, slicing, conditional statements | Completed |
-| [Day 02](Day-02/) | Lists: indexing, changing values, slicing, list methods, membership operators, concatenation, repetition, `extend()`, slicing with step, `for` loops over a list | In progress |
-| [Day 03](Day-03/) | Practice questions: lists, `append()`, `copy()`, `reverse()`, `sort()`, tuples and `count()` | In progress |
+| [Day 02](Day-02/) | Lists: indexing, changing values, slicing, list methods, membership operators, concatenation, repetition, `extend()`, slicing with step, `for` loops over a list | Completed |
+| [Day 03](Day-03/) | Practice questions: lists, `append()`, `copy()`, `reverse()`, `sort()`, tuples and `count()` | Completed |
 
 ## Repository Structure
 
