@@ -2,14 +2,14 @@
 
 movies = [] 
 movies.append(input("Enter 1st movie name:")) 
-movies.append(input("Enter 2st movie name:"))
-movies.append(input("Enter 3st movie name:"))
+movies.append(input("Enter 2nd movie name:"))
+movies.append(input("Enter 3rd movie name:"))
 
 print(movies)
 
 
 
-#WAP to check if a list contains ewlement in the list is palindrome or not.
+#WAP to check if a list contains element in the list is palindrome or not.
 
 List1 = [1, 2, 3, 2, 1]
 

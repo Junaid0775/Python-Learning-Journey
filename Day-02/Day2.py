@@ -3,7 +3,7 @@ my_list = [23, 34, 43.5, "Junaid", True]
 print(my_list)
 print(type(my_list)) #Printing data type of the list.
 print(type(my_list[0])) #Printing data type of the first element of the list.
-print(my_list[3][3]) #This line accesses the 4th element of list and its string at 4th position so as i have written [3][3] first will access the element and another will access the 4th position in the string, but it cant be applied in the integear
+print(my_list[3][3]) #This line accesses the 4th element of list and its string at 4th position so as i have written [3][3] first will access the element and another will access the 4th position in the string, but it only works on string elements, not on an integer (that gives a TypeError)
 print(my_list[3]) #Accessing 4th element of the list.
 print(len(my_list)) #printing the length of the list.
 
@@ -35,7 +35,7 @@ my_list = [4, 5, 1, 3, 6, 2, 1]
 my_list.append(7) #This will add the element 7 at the end of the
 print(my_list)
 my_list.sort() #This will sort the list in ascending order.
-                #Strings or characters can also be sorted according to there occurance in the list and occurance in alphabetical order.
+                #Strings or characters can also be sorted according to their occurrence in the list and occurrence in alphabetical order.
 print(my_list)
 my_list.sort(reverse=True) #This will sort the list in descending order.
 print(my_list)
@@ -43,7 +43,7 @@ my_list.reverse() #This will reverse the list.
 print(my_list)
 my_list.insert(2, 10) #This will insert the element 10 at index 2.
 print(my_list)
-my_list.remove(1) #This will remove the dupliate element 1 after chhecking its fisrt occurance in the list.
+my_list.remove(1) #This will remove the duplicate element 1 after checking its first occurrence in the list.
 print(my_list)
 my_list.pop(7) #This will remove the element at index 7.
 print(my_list)
@@ -51,8 +51,8 @@ del my_list[1:3] #This will delete the elements from index 1 to index 2. It will
 print(my_list)
 
 
-##Memebership operators in list
-#Memebership operator returns True or false depending on the condition. It is used to check if an element is present in the list or not.
+##Membership operators in list
+#Membership operator returns True or false depending on the condition. It is used to check if an element is present in the list or not.
 
 #in operator (it is used to check if an element is present in the list or not.)
 
@@ -77,9 +77,9 @@ else:
 
 
 
-##Concatination of list
+##Concatenation of list
 
-#In concationation we add up and combine two or more list into one single list.
+#In concatenation we add up and combine two or more list into one single list.
 A = [1, 2, 3]
 B = [4, 5, 6]
 C = A + B
@@ -89,7 +89,7 @@ print(C) # This will print the concatenated list of A and B.
 #In repetition we can repeat the elements of the list for a specific number of times.
 
 A = [1, 2, 3]
-B = print(A * 3) #This will print the element of the list A repeating 3 times.
+print(A * 3) #This will print the element of the list A repeating 3 times.
 
 ##List.extend() method
 #The extend() method adds the elements of a list (or any iterable), to the end
@@ -99,7 +99,7 @@ listB = [4, 5, 6]
 listA.extend(listB) #This will add the elements of listB to the end of listA.
 print(listA) #This will print the listA after adding the elements of listB to the end of listA.
 
-#In this function every iterable are treadted as individual elements and added to the end of the list. For example if we add a string to the list then every character of the string will be added to the end of the list as individual elements.
+#In this function every iterable are treated as individual elements and added to the end of the list. For example if we add a string to the list then every character of the string will be added to the end of the list as individual elements.
 A = ["cd", "ef"]
 A.extend("gh") #This will add the elements of the string "g" and "h" to the end of list A as individual elements.
 print(A) #This will print the list A after adding the elements of the string "g" and "h" to the end of list A as individual elements.
@@ -126,7 +126,7 @@ for fruit in fruits:
 fruits = ["apple", "banana", "cherry"]
 
 for i in range(len(fruits)):
-    print(fruits[i]) #This will print the elements of the list one by one using the index of the elements.  
+    print(fruits[i]) #This will print the elements of the list one by one using the index of the elements.
 
-    
+
 
