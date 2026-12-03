@@ -28,7 +28,8 @@ The repository contains:
 | Day | Topics | Status |
 |---|---|---|
 | [Day 01](Day-01/) | Strings, concatenation, length, indexing, slicing, conditional statements | Completed |
-| Day 02 | To be updated | Not started |
+| [Day 02](Day-02/) | Lists: indexing, changing values, slicing, list methods, membership operators, concatenation, repetition, `extend()`, slicing with step, `for` loops over a list | In progress |
+| [Day 03](Day-03/) | Practice questions: lists, `append()`, `copy()`, `reverse()`, `sort()`, tuples and `count()` | In progress |
 
 ## Repository Structure
 
@@ -36,9 +37,13 @@ The repository contains:
 Python-Learning-Journey/
 ├── README.md
 ├── .gitignore
-└── Day-01/
-    ├── Day1.py
-    └── Day1_QP.py
+├── Day-01/
+│   ├── Day1.py
+│   └── Day1_QP.py
+├── Day-02/
+│   └── Day2.py
+└── Day-03/
+    └── Day3_QP.py
 ```
 
 - **`Day-XX/` folders**: each day of learning has its own folder, for example `Day-01/`. A new folder is added only when that day has real learning material.
@@ -52,9 +57,11 @@ The programs need Python 3. Run them from the repository root:
 ```bash
 python3 Day-01/Day1.py
 python3 Day-01/Day1_QP.py
+python3 Day-02/Day2.py
+python3 Day-03/Day3_QP.py
 ```
 
-`Day1_QP.py` is interactive. It asks for input in the terminal, and the number prompts expect whole numbers.
+`Day1_QP.py` and `Day3_QP.py` are interactive. They ask for input in the terminal, and the number prompts in `Day1_QP.py` expect whole numbers.
 
 ## Concepts Covered
 
@@ -86,6 +93,34 @@ These lists show the concepts I practised in each day's files. Practising a conc
 - Combining two conditions with `and`
 - Using the remainder operator `%` to check divisibility (even/odd and multiple of 7)
 
+### Day 02
+
+**Lists**
+
+- Creating a list with mixed data types and checking types with `type()`
+- Indexing, including indexing into a string inside a list (`my_list[3][3]`)
+- Finding the length of a list with `len()`
+- Changing values in a list (lists are mutable, strings are not)
+- Slicing with `list[start:end]` and with a step, `list[start:end:step]`
+- List methods: `append()`, `sort()`, `sort(reverse=True)`, `reverse()`, `insert()`, `remove()`, `pop()`, `extend()`
+- Deleting a range of elements with `del`
+- Membership operators `in` and `not in`, alone and inside `if` / `else`
+- Concatenation with `+` and repetition with `*`
+
+**Loops (introduction)**
+
+- Looping over a list with `for`
+- Looping over indexes with `range(len(...))`
+
+### Day 03
+
+**Lists and tuples (practice)**
+
+- Building a list from user input with `append()`
+- Copying and reversing a list with `copy()` and `reverse()` to check for a palindrome
+- Counting items in a tuple with `count()`
+- Sorting a list of strings with `sort()`
+
 ## Practice Exercises
 
 ### Day 01
@@ -103,6 +138,19 @@ These lists show the concepts I practised in each day's files. Practising a conc
 3. Check whether a number entered by the user is even or odd.
 4. Find the greatest of three numbers entered by the user.
 5. Check whether a number is a multiple of 7.
+
+### Day 02
+
+[`Day2.py`](Day-02/Day2.py): list notes and examples covering every concept listed for Day 02 above.
+
+### Day 03
+
+[`Day3_QP.py`](Day-03/Day3_QP.py): practice questions
+
+1. Ask the user for 3 movie names, store them in a list, and print the list.
+2. Check whether a list is a palindrome.
+3. Count the students with an "A" grade in a tuple.
+4. Sort a list of letters from "A" to "D".
 
 ## Future Learning Roadmap
 
